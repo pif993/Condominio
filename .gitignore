@@ -2,6 +2,7 @@ node_modules/
 dist/
 dist-electron/
 release/
+release-catalina/
 *.log
 *.tsbuildinfo
 .DS_Store

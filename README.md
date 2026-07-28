@@ -31,3 +31,7 @@ npm run dev
 Per lo sviluppo è supportato Node.js 22.12 o successivo. Per generare localmente il pacchetto nativo usare `npm run dist:mac`.
 
 Prima della distribuzione pubblica vanno verificati firma Apple, notarizzazione e audit indipendente: nessun software può promettere sicurezza assoluta.
+
+## macOS Catalina
+
+Per i Mac Intel che non possono essere aggiornati oltre macOS 10.15.x è disponibile una variante transitoria separata in [`macos-catalina/`](macos-catalina/README.md). La relativa release si genera con un tag come `v0.1.0-catalina` oppure localmente con `npm run dist:catalina`.

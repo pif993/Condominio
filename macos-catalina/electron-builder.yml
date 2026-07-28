@@ -1,0 +1,27 @@
+appId: it.condominio.ai.catalina
+productName: Condominio AI Catalina
+electronVersion: 32.3.3
+asar: true
+
+directories:
+  output: release-catalina
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+
+mac:
+  category: public.app-category.finance
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  minimumSystemVersion: 10.15.0
+  target:
+    - target: dmg
+      arch: x64
+    - target: zip
+      arch: x64
+  artifactName: Condominio-AI-Catalina-${version}-${arch}.${ext}
+
+dmg:
+  sign: false
